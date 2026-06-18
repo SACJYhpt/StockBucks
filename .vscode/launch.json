@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run StockBucks",
+      "request": "launch",
+      "mainClass": "com.stockbucks/com.stockbucks.App",
+      "projectName": "StockBucks",
+      "cwd": "${workspaceFolder}",
+      "preLaunchTask": "Maven Clean Compile",
+      "console": "integratedTerminal"
+    }
+  ]
+}
